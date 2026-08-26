@@ -1,0 +1,2 @@
+import{t as e}from"./rolldown-runtime.p8eEpTWT.mjs";function t(e,t){return{description:`Effortlessly build a fully functional, responsive, no-code website for AI-driven products in minutes using free Framer and Figma components.`,robots:`max-image-preview:large`,socialImage:`https://framerusercontent.com/assets/uQoSckiFnCgi7xMfm7dMhRfAxM.png`,title:`Free AI Startup Website Kit`}}var n=e((()=>{}));export{t as n,n as t};
+//# sourceMappingURL=shared-lib.BAFZtqDv.mjs.map

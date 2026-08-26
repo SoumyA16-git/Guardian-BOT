@@ -1,0 +1,139 @@
+# ============================================================
+# UNIVERSAL PROJECT GITIGNORE
+# ============================================================
+
+# Git
+.git/
+**/.git/
+
+# Node
+node_modules/
+**/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment / secrets
+.env
+.env.*
+**/.env
+**/.env.*
+.env.example
+**/.env.example
+.env.production
+**/.env.production
+.env.local
+**/.env.local
+DEBUG_INSTRUCTIONS.md
+**/DEBUG_INSTRUCTIONS.md
+SOLUTION.md
+**/SOLUTION.md
+contact.php
+**/contact.php
+setup_aws_env.ps1
+**/setup_aws_env.ps1
+INFINITYFREE_FIX.md
+**/INFINITYFREE_FIX.md
+create_repo.js
+**//create_repo.js
+
+
+# Build output
+dist/
+**/dist/
+build/
+**/build/
+out/
+**/out/
+.next/
+**/.next/
+.nuxt/
+**/.nuxt/
+coverage/
+**/coverage/
+dist.zip
+**/dist.zip
+deployment_package.zip
+**/deployment_package.zip
+
+
+
+# Framework caches
+.cache/
+**/.cache/
+.vite/
+**/.vite/
+.turbo/
+**/.turbo/
+
+# Python
+__pycache__/
+**/__pycache__/
+*.pyc
+.venv/
+venv/
+**/.venv/
+**/venv/
+
+# PHP
+vendor/
+**/vendor/
+composer.lock
+
+# IDE
+.vscode/
+**/.vscode/
+.idea/
+**/.idea/
+.cursor/
+**/.cursor/
+.codeium/
+**/.codeium/
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Logs
+*.log
+logs/
+**/logs/
+
+# Temporary
+tmp/
+**/tmp/
+temp/
+**/temp/
+
+# Release files
+daswebsolutions-releases/
+**/daswebsolutions-releases/
+releases/
+**/releases/
+release/
+**/release/
+
+# ZIP release files
+*-SHA256.txt
+
+# Local deployment archives
+deploy.zip
+deploy_*.zip
+
+# Local test/debug files
+**/standalone_test.php
+**/test_*.php
+**/*_test.php
+**/debug_*.php
+**/*debug*.php
+
+# Backup files
+*.bak
+*.tmp
+*.swp
+
+# ============================================================
+# END
+# ============================================================

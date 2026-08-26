@@ -1,0 +1,12 @@
+{
+  "1276455317462323200": {
+    "modAlertChannelId": "1497707896866082896",
+    "spamThreshold": 30,
+    "timeoutMinutes": 60
+  },
+  "1297958035389677638": {
+    "modAlertChannelId": "1497729721830477834",
+    "spamThreshold": 20,
+    "timeoutMinutes": 60
+  }
+}
